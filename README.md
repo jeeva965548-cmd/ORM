@@ -50,11 +50,7 @@ class swiggyAdmin(admin.ModelAdmin):
 
 
 
-## OUTPUT
-
-
-
-![alt text](<Screenshot 2026-11-25 162313
-png>)
+##! OUTPUT
+![alt text](<Screenshot 2026-11-25 162313.png>)
 ## RESULT
 Thus the program for creating E-commerce website database using ORM hass been executed successfully
